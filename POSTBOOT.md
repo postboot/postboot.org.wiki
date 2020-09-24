@@ -8,7 +8,6 @@ Code a website using the same stack as Project-KAPF (React, Express, Material-UI
 
 Objectives
 1. Display/Explain the mission of POSTBoot
-2. Display Members and their portfolios.
+2. Display/Advertise/Sell Members and their portfolios.
 
-Mission
-For members to maintain skills, practice for the job they want, and be gainfully employed.
+**Mission:** For members to maintain skills, practice for the job they want, and develop their career profile, to become gainfully employed.
