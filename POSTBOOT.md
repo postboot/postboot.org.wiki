@@ -10,4 +10,4 @@ Objectives
 1. Display/Explain the mission of POSTBoot
 2. Display/Advertise/Sell Members and their portfolios.
 
-**Mission:** For members to maintain skills, practice for the job they want, and develop their career profile, to become gainfully employed.
+### **Mission:** For members to maintain skills, practice for the job they want, and develop their career profile, to become gainfully employed.
