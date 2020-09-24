@@ -1,10 +1,10 @@
 # Stakeholder Ethos and Expectations
 For this Project, [npgockel](https://github.com/npgockel) will be acting as the stakeholder
 
-### Ethos: Get back in the groove.
+## Ethos: Get back in the groove.
 Code a website using the same stack as Project-KAPF (React, Express, Material-UI, SQL)
 
-### Expectations -> GOALS
+## Expectations -> GOALS
 
 Objectives
 1. Display/Explain the mission of POSTBoot
